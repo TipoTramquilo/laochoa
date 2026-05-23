@@ -2,9 +2,9 @@
 
 ### 🚀 About Me
 
-I'm finishing my studies in Computer Engineering at UCAB, with a strong foundation in **Backend development**. I'm driven to build robust and scalable solutions and eager to contribute to a dynamic and collaborative team, always looking for opportunities to improve my skills. 
+I'm finishing my studies in Computer Engineering at UCAB, and I absolutely love Full-Stack development. While I thrive across the entire stack, I have an incredibly strong foundation in Backend development and a passion for building robust, scalable solutions. I am a firm believer in clean code, I love keeping architecture pristine and maintainable, even if it means writing a little extra boilerplate to get things right.
 
-While I prefer specializing in Backend, I have a high capacity for adapting to Frontend, allowing me to collaborate efficiently on full-stack projects. Additionally, I possess **leadership skills** for team management and coordination.
+I’m driven to contribute to a dynamic and collaborative team, always looking for opportunities to level up my skills. Additionally, I possess strong leadership skills for team management and coordination, allowing me to bridge technical execution with efficient collaboration.
 
 - 🌱 Currently deep-diving into: **Hexagonal Architecture, DDD, and Railway Oriented Programming (ROP).**
 - 🎯 Looking to learn and master: **Behavior-Driven Development (BDD) and Test-Driven Development (TDD).**
@@ -23,7 +23,7 @@ While I prefer specializing in Backend, I have a high capacity for adapting to F
 #### 🎨 Frontend Development
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,redux,html,css,bootstrap" />
+    <img src="https://skillicons.dev/icons?i=react,redux,html,css,bootstrap,angular,tailwind" />
   </a>
 </p>
 
@@ -43,11 +43,11 @@ While I prefer specializing in Backend, I have a high capacity for adapting to F
 
 ---
 
-### 📚 Currently Studying
+### 📚 Current Focus & Interests
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=spring,aws,kubernetes,gcp" />
+    <img src="https://skillicons.dev/icons?i=deno,bun,net,spring,aws,kubernetes,gcp" />
   </a>
 </p>
 
